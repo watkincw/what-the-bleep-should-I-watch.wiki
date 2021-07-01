@@ -8,6 +8,10 @@
 * Introduction to TheMovieDB API
      * https://www.youtube.com/watch?v=bpHtxx_wmqw
 
+## API Help
+* RapidAPI Quick Start Guide(More helpful links regarding API's on the left hand side of the screen):
+     * https://docs.rapidapi.com/docs/basics-creating-a-project
 
 
-#### Please feel free to add more helpful links here so we all have access to it.
+
+### Please feel free to add more helpful links here so we all have access to it.
