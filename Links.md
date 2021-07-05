@@ -1,6 +1,10 @@
 ## Movie Database (IMDB Alternative) Overview:
 * https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
 
+## The Movie DB (JavaScript library)
+* Actual coding help(Available Methods & how to use them)
+     * https://github.com/cavestri/themoviedb-javascript-library
+
 ## YouTube Videos: 
 * How to Use RapidAPI [Quick Start] — API Discovery to Integration
      * https://www.youtube.com/watch?v=ViaBzK11EkE
