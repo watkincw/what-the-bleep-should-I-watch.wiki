@@ -9,7 +9,7 @@
      * https://www.youtube.com/watch?v=bpHtxx_wmqw
 
 ## API Help
-* **API HELP DOCUMENT** (You may have to sign into github again to view this file)
+* **The Movie Database API HELP DOCUMENT** (You may have to sign into github again to view this file)
      * https://gist.github.com/prof3ssorSt3v3/bd984b862b71ebbe0a65aee4f2e6746d
 * RapidAPI Quick Start Guide(More helpful links regarding API's on the left hand side of the screen):
      * https://docs.rapidapi.com/docs/basics-creating-a-project
