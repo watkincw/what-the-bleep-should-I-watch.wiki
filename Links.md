@@ -31,7 +31,7 @@
      * https://www.youtube.com/watch?v=bpHtxx_wmqw
 
 * Importing variables from other JS files
-     * youtube.com/watch?v=s9kNndJLOjg
+     * https://www.youtube.com/watch?v=s9kNndJLOjg
 
 
 
