@@ -1,7 +1,7 @@
 Project Requirements: 
 * Use a CSS framework other than Bootstrap.
 
-* Be deployed to GitHub Pages.
+* Be deployed to GitHub Pages. - DONE
 
 * Be interactive (i.e., accept and respond to user input).
 
