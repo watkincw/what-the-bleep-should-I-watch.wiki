@@ -1,5 +1,5 @@
-#### Webpage Design Ideas
+### Webpage Design Ideas
 * https://onepagelove.com/
 
-#### Color Scheme Helper
+### Color Scheme Helper
 * https://flatuicolors.com/
