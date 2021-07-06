@@ -16,6 +16,10 @@
 * Importing variables from other JS files
      * youtube.com/watch?v=s9kNndJLOjg
 
+## Materialize (CSS) Documentation/Help
+* https://materializecss.com/
+     * The sidebar on the left will point you in the right direction for documentation and how to use this CDN
+
 ## API Help
 * **The Movie Database API HELP DOCUMENT** (You may have to sign into github again to view this file)
      * https://gist.github.com/prof3ssorSt3v3/bd984b862b71ebbe0a65aee4f2e6746d
