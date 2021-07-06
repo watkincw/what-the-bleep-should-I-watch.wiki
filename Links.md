@@ -19,6 +19,12 @@
 ## API Help
 * **The Movie Database API HELP DOCUMENT** (You may have to sign into github again to view this file)
      * https://gist.github.com/prof3ssorSt3v3/bd984b862b71ebbe0a65aee4f2e6746d
+* API Key and Useful links from TMDB Support
+     * https://www.themoviedb.org/talk/60e39a1a07165000461a1629#60e39a1a07165000461a162c
+* The Movie Database API: Getting Started
+     * https://developers.themoviedb.org/3/getting-started/introduction
+
+
 * RapidAPI Quick Start Guide(More helpful links regarding API's on the left hand side of the screen):
      * https://docs.rapidapi.com/docs/basics-creating-a-project
 
