@@ -1,5 +1,6 @@
 ## Movie Database (IMDB Alternative) Overview:
 * https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
+* (The API Key on this page is not the API Key used in the project)
 
 ## The Movie DB (JavaScript library)
 * Actual coding help(Available Methods & how to use them)
