@@ -2,8 +2,6 @@
 
 As you work on your project, you may find yourself trying to remember where you learned some of the skills required to meet the requirements. Use the following tips to help you unblock any challenges you might encounter:
 
-## Deploying to GitHub Pages
-Review Module 1: HTML, CSS, and Git, Lesson 1: Set Up the Project (especially 1.1.8 Publish with GitHub Pages) to get a refresher on deployment.
 
 ## Quality Code
 For best practices on quality code conventions, review Module 1: HTML, CSS, and Git, Lesson 1: Set Up the Project and Lesson 2: Build the Header and Footer.
