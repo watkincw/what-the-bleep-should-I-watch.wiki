@@ -1,5 +1,5 @@
 Project Requirements: 
-* Use a CSS framework other than Bootstrap. - (MAYBE Materialize(https://materializecss.com/)) (MAYBE Tailwind CSS(https://tailwindcss.com/))
+* Use a CSS framework other than Bootstrap. - (Materialize(https://materializecss.com/)) - DONE
 
 * Be deployed to GitHub Pages. - DONE
 
