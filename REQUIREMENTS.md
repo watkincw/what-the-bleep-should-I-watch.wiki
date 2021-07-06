@@ -1,5 +1,5 @@
 Project Requirements: 
-* Use a CSS framework other than Bootstrap.
+* Use a CSS framework other than Bootstrap. - (Tailwind CSS)
 
 * Be deployed to GitHub Pages. - DONE
 
