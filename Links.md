@@ -6,16 +6,6 @@
 * Actual coding help(Available Methods & how to use them)
      * https://github.com/cavestri/themoviedb-javascript-library
 
-## YouTube Videos: 
-* How to Use RapidAPI [Quick Start] — API Discovery to Integration
-     * https://www.youtube.com/watch?v=ViaBzK11EkE
-
-* Introduction to TheMovieDB API
-     * https://www.youtube.com/watch?v=bpHtxx_wmqw
-
-* Importing variables from other JS files
-     * youtube.com/watch?v=s9kNndJLOjg
-
 ## Materialize (CSS) Documentation/Help
 * https://materializecss.com/
      * The sidebar on the left will point you in the right direction for documentation and how to use this CDN
@@ -31,6 +21,17 @@
 
 * RapidAPI Quick Start Guide(More helpful links regarding API's on the left hand side of the screen):
      * https://docs.rapidapi.com/docs/basics-creating-a-project
+
+
+## YouTube Videos: 
+* How to Use RapidAPI [Quick Start] — API Discovery to Integration
+     * https://www.youtube.com/watch?v=ViaBzK11EkE
+
+* Introduction to TheMovieDB API
+     * https://www.youtube.com/watch?v=bpHtxx_wmqw
+
+* Importing variables from other JS files
+     * youtube.com/watch?v=s9kNndJLOjg
 
 
 
