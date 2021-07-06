@@ -13,6 +13,9 @@
 * Introduction to TheMovieDB API
      * https://www.youtube.com/watch?v=bpHtxx_wmqw
 
+* Importing variables from other JS files
+     * youtube.com/watch?v=s9kNndJLOjg
+
 ## API Help
 * **The Movie Database API HELP DOCUMENT** (You may have to sign into github again to view this file)
      * https://gist.github.com/prof3ssorSt3v3/bd984b862b71ebbe0a65aee4f2e6746d
