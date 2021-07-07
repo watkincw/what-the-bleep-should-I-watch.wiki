@@ -3,5 +3,7 @@
 
 2. Make API work
      * how...
+     * Introduction to TheMovieDB API
+          * https://www.youtube.com/watch?v=bpHtxx_wmqw
 
 3. 
