@@ -1,3 +1,6 @@
+## Review/Critic Score API:
+* https://developer.nytimes.com/docs/movie-reviews-api/1/overview
+
 ## Movie Database (IMDB Alternative) Overview:
 * https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
 * (The API Key on this page is not the API Key used in the project)
