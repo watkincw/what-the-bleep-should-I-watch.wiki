@@ -1,4 +1,4 @@
-1. Make API work
+1. Implement API's Into JS file with fetch
      * Introduction to TheMovieDB API
           * https://www.youtube.com/watch?v=bpHtxx_wmqw
      * New York Times Movie Reviews API
@@ -15,3 +15,6 @@
 5. Scan through selected movies and find top 5-10 rated movies
 
 6. Display final selected movies to webpage
+     * Hardcode the element structure into HTML for all fields and fill using JS?
+     * OR 
+     * Pragmatically create elements in JS and implement them there?
