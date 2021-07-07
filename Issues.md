@@ -8,6 +8,7 @@
      * Use Materialize to style (https://materializecss.com/)
 
 3. Collect data inputs from survey
+     * Save inputs to localStorage(?)
 
 4. Scan through database for movies that match input parameters
 
