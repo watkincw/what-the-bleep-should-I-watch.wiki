@@ -1,7 +1,7 @@
 ## Review/Critic Score API:
 * https://developer.nytimes.com/docs/movie-reviews-api/1/overview
 * https://developer.nytimes.com/my-apps/aad31c2f-b62b-4222-8ea9-5cca1de1ec00
-(Use this API to add a link to the NYT review article)
+* (Use this API to add a link to the NYT review article)
 
 ## Movie Database (IMDB Alternative) Overview:
 * https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
