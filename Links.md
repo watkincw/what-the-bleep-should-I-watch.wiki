@@ -3,6 +3,7 @@
 * https://developer.nytimes.com/my-apps/aad31c2f-b62b-4222-8ea9-5cca1de1ec00
 * (Use this API to add a link to the NYT review article for each movie displayed)
      * Use /reviews/search.json http request (https://developer.nytimes.com/docs/movie-reviews-api/1/routes/reviews/search.json/get)
+          * Review 'run buddy' to find method of turning text into clickable text that will link you to the NYT review for given movie
 
 ## Movie Database (IMDB Alternative) Overview:
 * https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
