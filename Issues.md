@@ -1,6 +1,7 @@
 1. Implement API's Into JS file with fetch
      * Introduction to TheMovieDB API
           * https://www.youtube.com/watch?v=bpHtxx_wmqw
+          * https://www.youtube.com/watch?v=mWg2udweauY
      * New York Times Movie Reviews API
           * https://developer.nytimes.com/docs/movie-reviews-api/1/overview
 
