@@ -21,7 +21,7 @@
      * https://gist.github.com/prof3ssorSt3v3/bd984b862b71ebbe0a65aee4f2e6746d
 * API Key and Useful links from TMDB Support
      * https://www.themoviedb.org/talk/60e39a1a07165000461a1629#60e39a1a07165000461a162c
-* The Movie Database API: Getting Started
+* The Movie Database API: Documentation
      * https://developers.themoviedb.org/3/getting-started/introduction
 
 
