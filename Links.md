@@ -5,13 +5,12 @@
      * Use /reviews/search.json http request (https://developer.nytimes.com/docs/movie-reviews-api/1/routes/reviews/search.json/get)
           * Review 'run buddy' to find method of turning text into clickable text that will link you to the NYT review for given movie
 
-## Movie Database (IMDB Alternative) Overview:
-* https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
-* (The API Key on this page is not the API Key used in the project)
-
 ## The Movie DB (JavaScript library)
 * Actual coding help(Available Methods & how to use them)
      * https://github.com/cavestri/themoviedb-javascript-library
+#### Movie Database (IMDB Alternative) Overview:
+* https://rapidapi.com/rapidapi/api/movie-database-imdb-alternative/details
+* (The API Key on this page is not the API Key used in the project)
 
 ## Materialize (CSS) Documentation/Help
 * https://materializecss.com/
